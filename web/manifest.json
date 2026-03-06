@@ -1,0 +1,9 @@
+{
+    "name": "PrismQuant",
+    "short_name": "PrismQuant",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#000000",
+    "theme_color": "#00BCD4",
+    "description": "PrismQuant - Crypto Auto-Trading Dashboard"
+}
