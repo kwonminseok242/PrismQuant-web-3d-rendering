@@ -1,7 +1,5 @@
-import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../core/constants.dart';
-import '../widgets/rotating_widget.dart';
 import '../widgets/premium_hero_glow.dart';
 import 'hero_image.dart';
 import '../widgets/glass_card.dart';
@@ -198,11 +196,7 @@ class LandingPage extends StatelessWidget {
   Widget _buildHeroImage() {
     return PremiumHeroGlow(
       size: 520,
-      child: RotatingWidget(
-        duration: const Duration(seconds: 10),
-        maxAngle: math.pi / 15, // 12° 좌우 흔들림
-        child: buildHeroImage(),
-      ),
+      child: buildHeroImage(),
     );
   }
 
