@@ -24,9 +24,15 @@
 <img id="rm-fallback" src="PrismQ-Photoroom_test.png" alt="" aria-hidden="true">
 
 <script>
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (prefersReducedMotion) {
-  document.getElementById('rm-fallback').style.display = 'block';
+  var el = document.getElementById('rm-fallback');
+  el.style.display = 'block';
+  el.style.position = 'fixed';
+  el.style.inset = '0';
+  el.style.width = '100%';
+  el.style.height = '100%';
+  el.style.objectFit = 'contain';
 }
 </script>
 
